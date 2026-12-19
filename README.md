@@ -23,6 +23,10 @@
 
 
 ## Output
+<img width="987" height="642" alt="Screenshot 2026-12-02 101904" src="https://github.com/user-attachments/assets/e7f5db11-7a75-4df8-9949-72c4a4a0e444" />
+<img width="975" height="545" alt="Screenshot 2026-12-02 102050" src="https://github.com/user-attachments/assets/d248bdf9-86d0-4211-800d-6f452da49f6a" />
+<img width="1002" height="622" alt="Screenshot 2026-12-02 102103" src="https://github.com/user-attachments/assets/a876ae61-5ee5-483a-a788-47017797a1f7" />
+
 
 
 ### Name: M VIJAY VARSHAN
